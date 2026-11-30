@@ -1,0 +1,9 @@
+{
+  "name": "studyflow-mvp",
+  "version": "1.0.0",
+  "description": "Веб-трекер учебных задач и дедлайнов (MVP для Vibe Coding Sprint)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
