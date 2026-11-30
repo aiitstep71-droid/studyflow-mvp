@@ -38,7 +38,7 @@
 ## Инструкция по локальному запуску
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/your-username/studyflow-mvp.git
+   git clone https://github.com/aiitstep71-droid/studyflow-mvp.git
    cd studyflow-mvp
    ```
 2. Запустите локальный сервер (необходимо для работы ES6-модулей):
